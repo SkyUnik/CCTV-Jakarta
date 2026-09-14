@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "source": {
     "provider": "Direktorat Jenderal Bina Marga",
-    "road": "dalam-kota",
-    "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
-    "scrapedAt": "2026-09-02T15:45:05.157Z"
+    "road": "jorr-w2u-ulujami-kembangan",
+    "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
+    "scrapedAt": "2026-09-14T10:11:58.811Z"
   },
   "sources": [
     {
@@ -16,97 +16,97 @@
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "dalam-kota",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
-      "scrapedAt": "2026-09-02T15:45:05.157Z"
+      "scrapedAt": "2026-09-14T10:11:52.119Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "6-tol-dalam-kota-kelapa-gading-pulo-gebang",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=6-tol-dalam-kota-kelapa-gading-pulo-gebang",
-      "scrapedAt": "2026-09-01T08:38:31.383Z"
+      "scrapedAt": "2026-09-14T10:11:52.818Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "akses-tanjung-priok",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=akses-tanjung-priok",
-      "scrapedAt": "2026-09-01T08:38:31.732Z"
+      "scrapedAt": "2026-09-14T10:11:53.195Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jakarta-bogor-ciawi",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
-      "scrapedAt": "2026-09-01T08:38:32.097Z"
+      "scrapedAt": "2026-09-14T10:11:53.594Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "cawang-tj-priok-ancol-timur-jembatan-tigapluit",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=cawang-tj-priok-ancol-timur-jembatan-tigapluit",
-      "scrapedAt": "2026-09-01T08:38:32.451Z"
+      "scrapedAt": "2026-09-14T10:11:53.984Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "bekasi-cawang-kampung-melayu",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=bekasi-cawang-kampung-melayu",
-      "scrapedAt": "2026-09-01T08:38:32.792Z"
+      "scrapedAt": "2026-09-14T10:11:54.368Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "depok-antasari",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=depok-antasari",
-      "scrapedAt": "2026-09-01T08:38:33.134Z"
+      "scrapedAt": "2026-09-14T10:11:54.745Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jakarta-tangerang",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
-      "scrapedAt": "2026-09-01T08:38:33.475Z"
+      "scrapedAt": "2026-09-14T10:11:55.127Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-2-kunciran-cengkareng",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-kunciran-cengkareng",
-      "scrapedAt": "2026-09-01T08:38:33.821Z"
+      "scrapedAt": "2026-09-14T10:11:55.508Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-2-serpong-cinere",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-cinere",
-      "scrapedAt": "2026-09-01T08:38:34.165Z"
+      "scrapedAt": "2026-09-14T10:11:55.872Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-2-serpong-kunciran",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
-      "scrapedAt": "2026-09-01T08:38:34.512Z"
+      "scrapedAt": "2026-09-14T10:11:56.248Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-e-bambu-apus-rorotan",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
-      "scrapedAt": "2026-09-01T08:38:35.954Z"
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-s",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-s",
-      "scrapedAt": "2026-09-01T08:38:36.313Z"
+      "scrapedAt": "2026-09-14T10:11:57.037Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-w1",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w1",
-      "scrapedAt": "2026-09-01T08:38:36.680Z"
+      "scrapedAt": "2026-09-14T10:11:57.503Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "provider": "Direktorat Jenderal Bina Marga",
       "road": "jorr-w2u-ulujami-kembangan",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     }
   ],
   "cameras": [
@@ -115,7 +115,7 @@
       "providerCameraId": "257",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U AKSES ROAD KM 08",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/2283ae2e-ce70-4ec3-b487-d7bde9495981/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/bd92310a-ec89-41fd-8ff1-d1fe48a99905/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": null,
       "side": null,
@@ -124,14 +124,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-258",
       "providerCameraId": "258",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U IC KM 08",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/50eedc30-8242-497d-9603-e7108b62a011/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/b15d85c7-afee-44bb-ba9e-5b5519adcc59/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": null,
       "side": null,
@@ -140,14 +140,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-259",
       "providerCameraId": "259",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM 08+400",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/b4f2ea70-3f9c-4a19-ab0a-2bb5ab8eb7ee/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/c99cc1a9-624e-411c-af8e-ff26fd728c9f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 8.4,
       "side": "A",
@@ -156,14 +156,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-260",
       "providerCameraId": "260",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM 08+890",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/2f37d469-b98b-4d9d-af0f-dabd6bdf3312/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/ae094b85-9c15-4587-9b7c-8a9ad7d5cd2e/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 8.89,
       "side": "A",
@@ -172,14 +172,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-261",
       "providerCameraId": "261",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM.09+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/c96d6aad-4a0f-420d-a0c1-38c71988419d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/d2101ea7-1c76-4ab2-8c9b-4febf5d37e66/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 9,
       "side": "A",
@@ -188,14 +188,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-262",
       "providerCameraId": "262",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U POOL DEREK A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/d9df193b-71f3-4be0-83fa-ab9efdf719ba/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/433d3fae-b173-43d7-96b8-f9b4e116e3ff/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": null,
       "side": null,
@@ -204,14 +204,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-263",
       "providerCameraId": "263",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM 10+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/0559d3f1-df83-4aae-a405-5b3acdc08e47/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/c066ca61-2866-43b0-b902-7492b85129bb/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 10,
       "side": "A",
@@ -220,14 +220,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-264",
       "providerCameraId": "264",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U OFF RAMPP JOGLO 1",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/6a3100de-11eb-4ec0-81e0-1ea3b5783674/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/45aed7a4-6ec2-470e-b4f4-f30781aab3d0/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": null,
       "side": null,
@@ -236,14 +236,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-265",
       "providerCameraId": "265",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM.13+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/bbec57da-6e20-464a-b30c-48af478653bd/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/aae1a600-62fe-407a-9b4e-f104ec6549f8/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 13,
       "side": "A",
@@ -252,14 +252,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-266",
       "providerCameraId": "266",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM.15+800",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/0f65988e-fb05-41fb-a142-34b77ef952ad/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/e9830a9d-2621-46c6-a022-e9edd5c3b32f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 15.8,
       "side": "A",
@@ -268,14 +268,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2u-ulujami-kembangan-267",
       "providerCameraId": "267",
       "highwayId": "jorr-w2u-ulujami-kembangan",
       "name": "JORR W2U KM.16+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/10/a61e9ac5-0271-49ac-8690-28a35d85495c/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/10/ced18057-2bcf-4211-bd80-594d955e08fb/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2u-ulujami-kembangan",
       "km": 16,
       "side": "A",
@@ -284,14 +284,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.399Z"
+      "scrapedAt": "2026-09-14T10:11:58.811Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-244",
       "providerCameraId": "244",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 00+100",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/309e0037-e792-4973-ad09-5eb00573e6a2/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/3fffe98f-460e-4906-93a4-bad30417176f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 0.1,
       "side": "A",
@@ -303,7 +303,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z",
+      "scrapedAt": "2026-09-14T10:11:58.337Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -321,7 +321,7 @@
       "providerCameraId": "245",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 00+100",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/309e0037-e792-4973-ad09-5eb00573e6a2/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/3fffe98f-460e-4906-93a4-bad30417176f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 0.1,
       "side": null,
@@ -330,14 +330,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-246",
       "providerCameraId": "246",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 02+800",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/6fe7a188-e098-4d83-a738-ab923dc8dbf9/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/9b826574-cd55-45b9-a8ba-d32004565766/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 2.8,
       "side": "A",
@@ -349,7 +349,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z",
+      "scrapedAt": "2026-09-14T10:11:58.337Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -367,7 +367,7 @@
       "providerCameraId": "247",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 02+800",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/6fe7a188-e098-4d83-a738-ab923dc8dbf9/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/9b826574-cd55-45b9-a8ba-d32004565766/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 2.8,
       "side": null,
@@ -376,14 +376,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-248",
       "providerCameraId": "248",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S GT Pondok Ranji Arah Serpong",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/44cbb63e-3be8-4f4c-969c-24fea64fb945/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/a53cc45e-1cbb-455e-97a6-598f23fe2de4/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": null,
       "side": null,
@@ -392,14 +392,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-249",
       "providerCameraId": "249",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S GT Pondok Ranji Arah Serpong",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/44cbb63e-3be8-4f4c-969c-24fea64fb945/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/a53cc45e-1cbb-455e-97a6-598f23fe2de4/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": null,
       "side": null,
@@ -408,14 +408,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-250",
       "providerCameraId": "250",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S GT Pondok Ranji Arah Jakarta",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/5953a45b-425d-4b56-9924-20fdc80478cd/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/987c636c-f28b-41ee-804f-aa91adff8d71/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": null,
       "side": null,
@@ -424,14 +424,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-251",
       "providerCameraId": "251",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S GT Pondok Ranji Arah Jakarta",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/5953a45b-425d-4b56-9924-20fdc80478cd/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/987c636c-f28b-41ee-804f-aa91adff8d71/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": null,
       "side": null,
@@ -440,14 +440,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-252",
       "providerCameraId": "252",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S GT Pondok Ranji A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/e83d3fb8-3e75-4a50-98d2-1027a72beaa1/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/426f1976-605e-4431-812f-75c6e00efd09/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": null,
       "side": null,
@@ -456,14 +456,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-253",
       "providerCameraId": "253",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S GT Pondok Ranji A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/e83d3fb8-3e75-4a50-98d2-1027a72beaa1/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/426f1976-605e-4431-812f-75c6e00efd09/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": null,
       "side": null,
@@ -472,14 +472,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-254",
       "providerCameraId": "254",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 17+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/0329931b-0bda-4273-948f-dbb26e3e2a3d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/9c9dba24-cd0c-4c55-b045-5f0c0105eb35/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 17,
       "side": "A",
@@ -488,14 +488,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-255",
       "providerCameraId": "255",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 17+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/0329931b-0bda-4273-948f-dbb26e3e2a3d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/9c9dba24-cd0c-4c55-b045-5f0c0105eb35/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 17,
       "side": null,
@@ -504,14 +504,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w2s-pondok-ranji-ulujami-pondok-pinang-256",
       "providerCameraId": "256",
       "highwayId": "jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "name": "JORR W2S KM 18+800",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/9/afdbb1ad-1cd2-40f0-8ef4-64f4b083fd9f/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/9/7b70803e-5e8b-49c6-8191-1bea97b01e4f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-w2s-pondok-ranji-ulujami-pondok-pinang",
       "km": 18.8,
       "side": "A",
@@ -520,7 +520,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:37.062Z"
+      "scrapedAt": "2026-09-14T10:11:58.337Z"
     },
     {
       "id": "binamarga-jorr-w1-914",
@@ -539,7 +539,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -569,7 +569,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -599,7 +599,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -629,7 +629,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -659,7 +659,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -689,7 +689,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -719,7 +719,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.680Z",
+      "scrapedAt": "2026-09-14T10:11:57.503Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -749,7 +749,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -788,7 +788,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -827,7 +827,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -866,7 +866,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -905,7 +905,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -944,7 +944,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -983,7 +983,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1022,7 +1022,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1061,7 +1061,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1100,7 +1100,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1139,7 +1139,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1178,7 +1178,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1217,7 +1217,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -1253,7 +1253,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1279,7 +1279,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1305,7 +1305,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1331,7 +1331,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1357,7 +1357,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1383,7 +1383,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1409,7 +1409,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": null,
       "directions": [
         "A",
@@ -1435,7 +1435,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": null,
       "directions": [
         "A",
@@ -1461,7 +1461,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": null,
       "directions": [
         "A",
@@ -1487,7 +1487,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": null,
       "directions": [
         "A",
@@ -1516,7 +1516,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1555,7 +1555,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1589,7 +1589,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1621,7 +1621,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1646,7 +1646,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1680,7 +1680,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1714,7 +1714,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1748,7 +1748,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1782,7 +1782,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1817,7 +1817,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1856,7 +1856,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1895,7 +1895,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1934,7 +1934,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -1968,7 +1968,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2007,7 +2007,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2046,7 +2046,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2085,7 +2085,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2124,7 +2124,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2163,7 +2163,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2202,7 +2202,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2241,7 +2241,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2280,7 +2280,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "directions": [
         "A",
         "B"
@@ -2319,7 +2319,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:36.313Z",
+      "scrapedAt": "2026-09-14T10:11:57.037Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2346,7 +2346,7 @@
       "providerCameraId": "235",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 52+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/313a0a5d-2609-47ae-a34d-fea4b69283ad/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/f832a594-37be-4c2d-afb2-d28a94fe3940/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 52,
       "side": null,
@@ -2358,7 +2358,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2385,7 +2385,7 @@
       "providerCameraId": "227",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 45+700",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/fd7ba507-9cf8-4687-863e-5bf3512c14d4/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/491f5af2-5ac2-4538-ba77-ef6570765061/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 45.7,
       "side": null,
@@ -2397,7 +2397,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2424,7 +2424,7 @@
       "providerCameraId": "228",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 46+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/beadb569-a148-4c38-9d86-a3b3aad932aa/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/1fa04fc9-553b-426b-adf9-ea9715c343d4/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 46.5,
       "side": null,
@@ -2436,7 +2436,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2463,7 +2463,7 @@
       "providerCameraId": "229",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 47+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/22f4eba9-0995-46f3-93e3-cdc52f731ca9/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/82a63cfc-27ba-48e7-bcdb-5e0ded9a6644/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 47.2,
       "side": null,
@@ -2475,7 +2475,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2502,7 +2502,7 @@
       "providerCameraId": "230",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 48+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/53373402-431f-4a3f-80e1-b00f351a572e/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/9273b516-0fee-496c-8274-7fec5190977e/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 48,
       "side": null,
@@ -2514,7 +2514,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2537,11 +2537,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-231",
+      "providerCameraId": "231",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 48+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/9273b516-0fee-496c-8274-7fec5190977e/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 48,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-232",
       "providerCameraId": "232",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 49+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/05dce211-65c5-4a64-8c96-3357761e03c2/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/429519c4-af59-4e36-a4d1-d1ef366f2047/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 49,
       "side": null,
@@ -2553,7 +2569,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2580,7 +2596,7 @@
       "providerCameraId": "233",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 51+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/4a0bd5e6-e345-4c0b-823d-268f3176a7b6/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/4128f311-505f-46b5-b279-a3729432d46f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 51,
       "side": null,
@@ -2592,7 +2608,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2615,11 +2631,59 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-234",
+      "providerCameraId": "234",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 51+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/4128f311-505f-46b5-b279-a3729432d46f/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 51,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-226",
+      "providerCameraId": "226",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 45+700",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/491f5af2-5ac2-4538-ba77-ef6570765061/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 45.7,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-236",
+      "providerCameraId": "236",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 52+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/f832a594-37be-4c2d-afb2-d28a94fe3940/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 52,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-237",
       "providerCameraId": "237",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 53+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/d6203224-482e-44aa-9ef0-778f5b0863e9/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/5eb3a7ac-4a9b-4f9b-8d82-ca2fb62edfff/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 53,
       "side": null,
@@ -2631,7 +2695,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2654,11 +2718,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-238",
+      "providerCameraId": "238",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 53+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/5eb3a7ac-4a9b-4f9b-8d82-ca2fb62edfff/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 53,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-239",
       "providerCameraId": "239",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 54+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/7b19c65f-a19c-4428-aa4f-54ca5fde6bd6/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/1cf34cc3-65f8-4afe-a5b5-4d750aabc660/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 54,
       "side": null,
@@ -2670,7 +2750,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2693,11 +2773,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-240",
+      "providerCameraId": "240",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 54+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/1cf34cc3-65f8-4afe-a5b5-4d750aabc660/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 54,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-241",
       "providerCameraId": "241",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 55+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/b6383f6a-9d74-40a7-b186-18eae124516a/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/32114611-a47e-4033-9b26-3b47004e0b78/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 55.5,
       "side": null,
@@ -2709,7 +2805,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2736,7 +2832,7 @@
       "providerCameraId": "242",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 56+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/3a9286c7-3290-4415-be21-a2c510c2e5e0/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/7d0308f2-ca1f-4c1d-b99f-dc159b302136/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 56.5,
       "side": null,
@@ -2748,7 +2844,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2775,7 +2871,7 @@
       "providerCameraId": "243",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 57+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/1649e655-08f7-4999-b79f-0af9941b5087/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/2c35ac7c-88e7-49b8-b187-6b7513d28c19/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 57,
       "side": null,
@@ -2787,7 +2883,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2814,7 +2910,7 @@
       "providerCameraId": "218",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 40+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/397849a9-10f5-445b-95f7-f7fe2a869e4f/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/b4f3125e-b845-4ead-926f-204d1eb2b502/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 40,
       "side": null,
@@ -2826,7 +2922,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2853,7 +2949,7 @@
       "providerCameraId": "210",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 35+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/5a122359-e2a6-4019-bb08-e0b6068dde7d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/d6f47c00-57d9-4410-995e-7b42bcd64931/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 35.6,
       "side": null,
@@ -2865,7 +2961,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2892,7 +2988,7 @@
       "providerCameraId": "211",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 36+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/d4f6b93b-22af-423b-a669-b633cf47a701/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/9dc42b3a-0dee-47db-afad-79186dd1418c/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 36,
       "side": null,
@@ -2904,7 +3000,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2927,11 +3023,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-212",
+      "providerCameraId": "212",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 36+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/9dc42b3a-0dee-47db-afad-79186dd1418c/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 36,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-213",
       "providerCameraId": "213",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 37+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/c5332715-203f-4b75-b471-575e1aee07e5/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/42bcd71d-2056-41ea-ae11-d7f89e0c7bfe/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 37,
       "side": null,
@@ -2943,7 +3055,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -2966,11 +3078,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-214",
+      "providerCameraId": "214",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 37+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/42bcd71d-2056-41ea-ae11-d7f89e0c7bfe/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 37,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-215",
       "providerCameraId": "215",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 38+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/fcecfd64-46a4-48da-a71b-e4fb5ae4c467/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/a6154025-9874-471e-8d3a-98f582667c5d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 38,
       "side": null,
@@ -2982,7 +3110,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3005,11 +3133,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-216",
+      "providerCameraId": "216",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 38+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/a6154025-9874-471e-8d3a-98f582667c5d/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 38,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-217",
       "providerCameraId": "217",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 39+400",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/be6df931-f8f8-473e-886d-dd0db5438bfc/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/e48285ae-4665-49cd-9e81-f7a565a2251d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 39.4,
       "side": null,
@@ -3021,7 +3165,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3048,7 +3192,7 @@
       "providerCameraId": "209",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 34+800",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/5b03ecde-f516-4e3b-92ca-557bf7ec9259/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/b45f3813-7555-4d20-9a96-bf55635c91f1/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 34.8,
       "side": null,
@@ -3060,7 +3204,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3087,7 +3231,7 @@
       "providerCameraId": "219",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 41+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/cec36e31-aa41-416f-a64f-2d8b22a73df1/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/d24490cf-725d-482f-98af-83839166f79d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 41,
       "side": null,
@@ -3099,7 +3243,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3126,7 +3270,7 @@
       "providerCameraId": "220",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 42+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/be31e7db-65f8-4dac-9246-17ab1b6d872d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/59a489c5-b8dc-4848-bc92-c0d6d72448c5/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 42,
       "side": null,
@@ -3138,7 +3282,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3161,11 +3305,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-221",
+      "providerCameraId": "221",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 42+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/59a489c5-b8dc-4848-bc92-c0d6d72448c5/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 42,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-222",
       "providerCameraId": "222",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 43+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/cac0665f-f613-4b99-9ec6-3bb11baef649/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/39ecf536-d6bf-44b7-82f6-a62c75b63cb2/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 43,
       "side": null,
@@ -3177,7 +3337,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3200,11 +3360,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-223",
+      "providerCameraId": "223",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 43+000",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/39ecf536-d6bf-44b7-82f6-a62c75b63cb2/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 43,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-e-bambu-apus-rorotan-224",
       "providerCameraId": "224",
       "highwayId": "jorr-e-bambu-apus-rorotan",
       "name": "JORR E KM 44+050",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/8/28b67b05-8bf2-422e-9608-afd5550a63b4/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/66acb292-aed3-4fe2-98fd-589a31bf6eea/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
       "km": 44.05,
       "side": null,
@@ -3216,7 +3392,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:35.954Z",
+      "scrapedAt": "2026-09-14T10:11:56.630Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3239,11 +3415,27 @@
       }
     },
     {
+      "id": "binamarga-jorr-e-bambu-apus-rorotan-225",
+      "providerCameraId": "225",
+      "highwayId": "jorr-e-bambu-apus-rorotan",
+      "name": "JORR E KM 44+050",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/8/66acb292-aed3-4fe2-98fd-589a31bf6eea/index.m3u8",
+      "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-e-bambu-apus-rorotan",
+      "km": 44.05,
+      "side": null,
+      "coordinates": null,
+      "roadPositionM": null,
+      "enabled": false,
+      "curationStatus": "needs_review",
+      "notes": "",
+      "scrapedAt": "2026-09-14T10:11:56.630Z"
+    },
+    {
       "id": "binamarga-jorr-2-serpong-kunciran-466",
       "providerCameraId": "466",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 25+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/33b8aaa3-c340-45c5-ae80-d9d7f2e5eba7/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/36130751-f94f-4d5c-9791-f1b02431af93/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 25.5,
       "side": "A",
@@ -3252,7 +3444,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3260,7 +3452,7 @@
       "providerCameraId": "467",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 14+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/e4cc134e-2935-4e39-a422-3cdfa37e0608/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/6186b825-8589-420a-99ec-d4c8200bb747/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 14,
       "side": "A",
@@ -3269,7 +3461,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3277,7 +3469,7 @@
       "providerCameraId": "468",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 14+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/3265984d-da85-4458-87d0-ddeb551c36a9/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/f807ce3b-2af4-4211-8253-9112170f00ae/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 14.2,
       "side": "A",
@@ -3286,7 +3478,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3294,7 +3486,7 @@
       "providerCameraId": "469",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 16+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/3835cfac-4aa6-434b-812d-f78a876cce64/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/dddda604-7a83-4a02-8230-50367ecf560c/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 16.2,
       "side": "A",
@@ -3303,7 +3495,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3311,7 +3503,7 @@
       "providerCameraId": "470",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 18+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/7fc2bfd3-49f4-4065-88d6-f39efaff5488/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/3b506325-28fd-497d-92d0-4a3a6d346fe9/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 18.2,
       "side": "A",
@@ -3320,7 +3512,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3328,7 +3520,7 @@
       "providerCameraId": "471",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 19+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/d543a871-7dc8-4648-9cf1-da443b58e2ae/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/88da39ff-6209-4e29-adf1-a725fb6e7ea8/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 19.2,
       "side": "A",
@@ -3337,7 +3529,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3345,7 +3537,7 @@
       "providerCameraId": "472",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 22+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/3ebe03ca-a1e7-4d75-ab64-b9e68adfd5e4/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/7be5c1ef-7916-426e-8339-eaa4512fe0b7/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 22.2,
       "side": "A",
@@ -3354,7 +3546,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3362,7 +3554,7 @@
       "providerCameraId": "473",
       "highwayId": "jorr-2-serpong-kunciran",
       "name": "(MTN) KM 23+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/28/82a76e44-44d5-4be6-a63f-895535fd4e23/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/28/f102c0e9-096d-43ea-979f-31c6ff6aa2f9/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-kunciran",
       "km": 23.2,
       "side": "A",
@@ -3371,7 +3563,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.512Z",
+      "scrapedAt": "2026-09-14T10:11:56.248Z",
       "locationReview": null
     },
     {
@@ -3379,7 +3571,7 @@
       "providerCameraId": "559",
       "highwayId": "jorr-2-serpong-cinere",
       "name": "CSJ KM 27+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/32/7dd41f45-09b1-4d22-80f8-aad01c16bd70/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/32/adc33402-d606-4e89-8f18-2ada2854ca09/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-cinere",
       "km": 27.2,
       "side": "A",
@@ -3388,7 +3580,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.165Z",
+      "scrapedAt": "2026-09-14T10:11:55.872Z",
       "locationReview": null
     },
     {
@@ -3396,7 +3588,7 @@
       "providerCameraId": "560",
       "highwayId": "jorr-2-serpong-cinere",
       "name": "CSJ TL PAMULANG",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/32/a7370cb6-dcbf-4272-8a20-6f4b37d6e79a/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/32/e0386697-37e1-447f-ade5-17d75e47435c/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-cinere",
       "km": null,
       "side": null,
@@ -3405,14 +3597,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.165Z"
+      "scrapedAt": "2026-09-14T10:11:55.872Z"
     },
     {
       "id": "binamarga-jorr-2-serpong-cinere-561",
       "providerCameraId": "561",
       "highwayId": "jorr-2-serpong-cinere",
       "name": "CSJ KM 33+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/32/0444943c-0b51-45d2-84c3-c1e674f78aca/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/32/ebfa54b8-2673-4b7a-a016-e306df816eb2/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-serpong-cinere",
       "km": 33,
       "side": "A",
@@ -3421,7 +3613,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:34.165Z",
+      "scrapedAt": "2026-09-14T10:11:55.872Z",
       "locationReview": null
     },
     {
@@ -3429,7 +3621,7 @@
       "providerCameraId": "562",
       "highwayId": "jorr-2-kunciran-cengkareng",
       "name": "JKC KM 01+300",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/33/14435a60-e36a-4a2b-ac9e-495c49cfd8af/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/33/df7dd0c0-4b6c-4a2d-b3ca-620b480444a8/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-kunciran-cengkareng",
       "km": 1.3,
       "side": "A",
@@ -3441,7 +3633,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.821Z",
+      "scrapedAt": "2026-09-14T10:11:55.508Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3459,7 +3651,7 @@
       "providerCameraId": "563",
       "highwayId": "jorr-2-kunciran-cengkareng",
       "name": "JKC GT Benda arah Kunciran B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/33/66248b3f-0bc6-476d-b1ec-4967749e5d8a/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/33/692b7e7f-5d96-4374-a019-7e74cc67d823/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-kunciran-cengkareng",
       "km": null,
       "side": null,
@@ -3471,7 +3663,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.821Z",
+      "scrapedAt": "2026-09-14T10:11:55.508Z",
       "directions": [
         "A",
         "B"
@@ -3497,7 +3689,7 @@
       "providerCameraId": "564",
       "highwayId": "jorr-2-kunciran-cengkareng",
       "name": "JKC GT Benda arah Kunciran A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/33/c2db94ca-4291-44aa-a057-b47680f3b15b/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/33/a0647fd8-cf92-4b68-845f-f30ecd76e60c/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-kunciran-cengkareng",
       "km": null,
       "side": null,
@@ -3509,7 +3701,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.821Z",
+      "scrapedAt": "2026-09-14T10:11:55.508Z",
       "directions": [
         "A",
         "B"
@@ -3535,7 +3727,7 @@
       "providerCameraId": "565",
       "highwayId": "jorr-2-kunciran-cengkareng",
       "name": "JKC KM 07+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/33/ea4cc2c9-274f-42ac-b334-c343ecbaeaad/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/33/cffd5aa9-f830-42d3-a67f-a7c5530dc7b7/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jorr-2-kunciran-cengkareng",
       "km": 7,
       "side": "A",
@@ -3547,7 +3739,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.821Z",
+      "scrapedAt": "2026-09-14T10:11:55.508Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3565,7 +3757,7 @@
       "providerCameraId": "73",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 00+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/ff334e49-48ad-48de-9cee-21ea1cc85b4e/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/2fc4cd8e-df2f-4c8f-9d43-a6e05c1c5988/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 0.6,
       "side": "A",
@@ -3577,7 +3769,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3595,7 +3787,7 @@
       "providerCameraId": "74",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 04+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/dbb1db02-ba40-4922-a6e9-a6e79faf1db5/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/b67018f8-5668-446c-9188-1c0dc43a2559/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 4.6,
       "side": "A",
@@ -3607,7 +3799,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3625,7 +3817,7 @@
       "providerCameraId": "75",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER GT. MERUYA 2",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/a27afb65-c042-4fa4-94d7-518b96492c42/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/00c06b07-57c8-461a-ad40-fabadf8fb516/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": null,
       "side": null,
@@ -3634,14 +3826,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z"
+      "scrapedAt": "2026-09-14T10:11:55.127Z"
     },
     {
       "id": "binamarga-jakarta-tangerang-76",
       "providerCameraId": "76",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER GT. MERUYA 2",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/a27afb65-c042-4fa4-94d7-518b96492c42/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/00c06b07-57c8-461a-ad40-fabadf8fb516/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": null,
       "side": null,
@@ -3650,14 +3842,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z"
+      "scrapedAt": "2026-09-14T10:11:55.127Z"
     },
     {
       "id": "binamarga-jakarta-tangerang-77",
       "providerCameraId": "77",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 07+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/ffd733bc-514b-4f25-a7d8-691d5af9a8e0/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/d102875a-4607-47b4-9f73-32bd4e4dfbc5/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 7.2,
       "side": "A",
@@ -3669,7 +3861,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3687,7 +3879,7 @@
       "providerCameraId": "78",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 07+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/ffd733bc-514b-4f25-a7d8-691d5af9a8e0/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/d102875a-4607-47b4-9f73-32bd4e4dfbc5/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 7.2,
       "side": null,
@@ -3696,14 +3888,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z"
+      "scrapedAt": "2026-09-14T10:11:55.127Z"
     },
     {
       "id": "binamarga-jakarta-tangerang-79",
       "providerCameraId": "79",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 10+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/9810e63c-0bae-421e-8678-a66366dd1647/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/255a2447-d590-4225-877f-ab1b2f8ca187/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 10.6,
       "side": "A",
@@ -3715,7 +3907,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3733,7 +3925,7 @@
       "providerCameraId": "80",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 10+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/9810e63c-0bae-421e-8678-a66366dd1647/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/255a2447-d590-4225-877f-ab1b2f8ca187/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 10.6,
       "side": null,
@@ -3742,14 +3934,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z"
+      "scrapedAt": "2026-09-14T10:11:55.127Z"
     },
     {
       "id": "binamarga-jakarta-tangerang-81",
       "providerCameraId": "81",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 11+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/710edb3e-5de3-41c5-b313-4a7912f9dac1/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/497ff014-3619-491b-b00a-42a89c1be0d4/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 11.6,
       "side": "A",
@@ -3761,7 +3953,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3779,7 +3971,7 @@
       "providerCameraId": "82",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 13+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/4e1090d4-e803-4339-a906-44b2890b0dc5/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/89127dad-1014-48a4-a715-79603ba04208/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 13.6,
       "side": "A",
@@ -3791,7 +3983,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3809,7 +4001,7 @@
       "providerCameraId": "83",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 15+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/38db8757-5a66-4d94-b2b9-629f8ed7a3fc/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/2e5b666f-d4ff-4f39-a481-53bf9130d8cf/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 15.5,
       "side": "A",
@@ -3821,7 +4013,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3839,7 +4031,7 @@
       "providerCameraId": "84",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 17+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/faa82474-3436-4413-bd4c-fec26eb91e70/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/77e2672f-c97a-462f-82be-3f2fa4bdedf7/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 17.6,
       "side": "A",
@@ -3851,7 +4043,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3869,7 +4061,7 @@
       "providerCameraId": "85",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 17+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/faa82474-3436-4413-bd4c-fec26eb91e70/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/77e2672f-c97a-462f-82be-3f2fa4bdedf7/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 17.6,
       "side": null,
@@ -3878,14 +4070,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z"
+      "scrapedAt": "2026-09-14T10:11:55.127Z"
     },
     {
       "id": "binamarga-jakarta-tangerang-86",
       "providerCameraId": "86",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 19+300",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/180d4ccd-d2c2-42f3-8ef1-950b1190d0ad/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/c525edad-0d62-4484-9966-1de641dc065a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 19.3,
       "side": "A",
@@ -3897,7 +4089,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3915,7 +4107,7 @@
       "providerCameraId": "87",
       "highwayId": "jakarta-tangerang",
       "name": "JANGER KM 25+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/4/254c0732-9f28-4734-ad91-83fb75483dce/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/4/93a10cde-4dba-4eb4-8bfb-35a9a82c09c3/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-tangerang",
       "km": 25.5,
       "side": "A",
@@ -3927,7 +4119,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.475Z",
+      "scrapedAt": "2026-09-14T10:11:55.127Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3957,7 +4149,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.134Z",
+      "scrapedAt": "2026-09-14T10:11:54.745Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -3987,7 +4179,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.134Z",
+      "scrapedAt": "2026-09-14T10:11:54.745Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4017,7 +4209,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:33.134Z",
+      "scrapedAt": "2026-09-14T10:11:54.745Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4044,7 +4236,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z"
+      "scrapedAt": "2026-09-14T10:11:54.368Z"
     },
     {
       "id": "binamarga-bekasi-cawang-kampung-melayu-1249",
@@ -4060,7 +4252,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z"
+      "scrapedAt": "2026-09-14T10:11:54.368Z"
     },
     {
       "id": "binamarga-bekasi-cawang-kampung-melayu-1250",
@@ -4076,7 +4268,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z"
+      "scrapedAt": "2026-09-14T10:11:54.368Z"
     },
     {
       "id": "binamarga-bekasi-cawang-kampung-melayu-1308",
@@ -4095,7 +4287,7 @@
       "enabled": true,
       "curationStatus": "provisional_landmark",
       "notes": "Gerbang Tol Margajaya 1",
-      "scrapedAt": "2026-09-01T08:38:32.792Z",
+      "scrapedAt": "2026-09-14T10:11:54.368Z",
       "directions": [
         "A",
         "B"
@@ -4133,7 +4325,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z",
+      "scrapedAt": "2026-09-14T10:11:54.368Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4163,7 +4355,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z",
+      "scrapedAt": "2026-09-14T10:11:54.368Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4193,7 +4385,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z",
+      "scrapedAt": "2026-09-14T10:11:54.368Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4223,7 +4415,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z",
+      "scrapedAt": "2026-09-14T10:11:54.368Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4250,7 +4442,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z"
+      "scrapedAt": "2026-09-14T10:11:54.368Z"
     },
     {
       "id": "binamarga-bekasi-cawang-kampung-melayu-1326",
@@ -4269,7 +4461,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.792Z",
+      "scrapedAt": "2026-09-14T10:11:54.368Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4296,7 +4488,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.451Z",
+      "scrapedAt": "2026-09-14T10:11:53.984Z",
       "locationReview": null
     },
     {
@@ -4313,7 +4505,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.451Z",
+      "scrapedAt": "2026-09-14T10:11:53.984Z",
       "locationReview": null
     },
     {
@@ -4330,7 +4522,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.451Z",
+      "scrapedAt": "2026-09-14T10:11:53.984Z",
       "locationReview": null
     },
     {
@@ -4338,7 +4530,7 @@
       "providerCameraId": "15",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 16+400",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/8c638f6a-82cd-497b-b73f-2b55f07dec07/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/7cadb5eb-8001-4a80-a56c-ddb1f9064a8b/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 16.4,
       "side": null,
@@ -4347,7 +4539,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4355,7 +4547,7 @@
       "providerCameraId": "596",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 15+500 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/1d95be94-bb94-4eb6-9547-05240535d7d2/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/3a287e55-457c-4504-831f-70671697800d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 15.5,
       "side": "B",
@@ -4367,7 +4559,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4385,7 +4577,7 @@
       "providerCameraId": "27",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 45+000B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/7229930d-6fe3-4d4e-9a10-a6fb5cca0f45/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/87680e22-bc41-44f4-a2b2-86d53c363713/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 45,
       "side": "B",
@@ -4397,7 +4589,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4415,7 +4607,7 @@
       "providerCameraId": "26",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI BOGOR EXIT",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/88a07f23-9054-417a-9948-1403358e5533/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/71c6687e-1280-41e8-96ee-222cb2992b28/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": null,
       "side": null,
@@ -4424,14 +4616,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z"
+      "scrapedAt": "2026-09-14T10:11:53.594Z"
     },
     {
       "id": "binamarga-jakarta-bogor-ciawi-25",
       "providerCameraId": "25",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 38+400 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/fffb4413-3c75-425f-b77f-09a72a8b5df7/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/d71ec5c0-18d0-4ae5-aa2a-7f9fdc683888/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 38.4,
       "side": "B",
@@ -4443,7 +4635,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4461,7 +4653,7 @@
       "providerCameraId": "24",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 30+400 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/cdadd2b7-0f4b-41b3-8e63-b3fbf7c7e363/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/f3f5c7b0-c20d-4dfd-891c-73b6046ece4b/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 30.4,
       "side": "B",
@@ -4473,7 +4665,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4491,7 +4683,7 @@
       "providerCameraId": "23",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 24+000B | SS GUNUNG PUTRI",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/ba2aacf7-99eb-4b7b-82c6-69ef97efff78/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/72bec1c6-ff73-42fa-bac2-2e9948553bfa/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 24,
       "side": "B",
@@ -4503,7 +4695,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4521,7 +4713,7 @@
       "providerCameraId": "22",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 19+600 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/49b83a89-70ae-4c7b-9cd4-5b7a311dbf05/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/fec1f9ba-a701-4f58-9c68-b71a581bda2d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 19.6,
       "side": "B",
@@ -4533,7 +4725,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4551,7 +4743,7 @@
       "providerCameraId": "21",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 19+600 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/49b83a89-70ae-4c7b-9cd4-5b7a311dbf05/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/fec1f9ba-a701-4f58-9c68-b71a581bda2d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 19.6,
       "side": "B",
@@ -4563,7 +4755,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4581,7 +4773,7 @@
       "providerCameraId": "20",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 18+400",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/f4ebc6b4-9ffd-4501-90f2-04941d114814/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/fa58fd7c-151e-46b4-98e6-e744bfb72d31/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 18.4,
       "side": null,
@@ -4590,7 +4782,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4598,7 +4790,7 @@
       "providerCameraId": "19",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 18+400",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/f4ebc6b4-9ffd-4501-90f2-04941d114814/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/fa58fd7c-151e-46b4-98e6-e744bfb72d31/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 18.4,
       "side": null,
@@ -4607,14 +4799,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z"
+      "scrapedAt": "2026-09-14T10:11:53.594Z"
     },
     {
       "id": "binamarga-jakarta-bogor-ciawi-18",
       "providerCameraId": "18",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 17+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/159c09a9-75c5-476d-808e-ee17ffde620d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/12bff820-e2da-427e-8c14-7ab71c79c7a3/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 17.5,
       "side": null,
@@ -4623,7 +4815,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4631,7 +4823,7 @@
       "providerCameraId": "17",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 17+500",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/159c09a9-75c5-476d-808e-ee17ffde620d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/12bff820-e2da-427e-8c14-7ab71c79c7a3/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 17.5,
       "side": null,
@@ -4640,14 +4832,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z"
+      "scrapedAt": "2026-09-14T10:11:53.594Z"
     },
     {
       "id": "binamarga-jakarta-bogor-ciawi-16",
       "providerCameraId": "16",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 16+400 | JPO RAFLES HILLS",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/4d865844-9037-4ce0-a7ab-3b0f57b2c3ba/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/6bffa9b5-89bf-453b-972c-611ce1df8114/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 16.4,
       "side": null,
@@ -4656,7 +4848,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4664,7 +4856,7 @@
       "providerCameraId": "1",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 04+500 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/7c3beea8-a67a-46a7-8374-93c2112fed0f/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/06902013-c8ac-48b6-868e-df30609d9298/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 4.5,
       "side": "B",
@@ -4676,7 +4868,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4694,7 +4886,7 @@
       "providerCameraId": "14",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 15+000 | A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/8b6359b4-9d25-4846-9b07-ef27030afc3e/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/71756b4a-ae82-4fcd-85c7-3adf3cedccc4/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 15,
       "side": "A",
@@ -4706,7 +4898,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4724,7 +4916,7 @@
       "providerCameraId": "13",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 14+500B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/de868883-06f2-4272-ba1c-a54c716bbee6/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/d6412808-477e-4f07-801e-fd768f20e5de/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 14.5,
       "side": "B",
@@ -4736,7 +4928,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4754,7 +4946,7 @@
       "providerCameraId": "12",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 14+000 | TUNNEL CBBR EXIT",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/6ea8c3ac-5eda-4a35-825d-a2c49b9db775/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/0c5afebd-a50d-4706-9fd4-947488e0ff0d/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 14,
       "side": null,
@@ -4763,7 +4955,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4771,7 +4963,7 @@
       "providerCameraId": "11",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 13+150 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/9dc9d26b-7b6c-456b-871f-8afd878a2fda/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/ed9cfcb9-98bb-4649-8775-b27fb7001db1/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 13.15,
       "side": "B",
@@ -4783,7 +4975,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4801,7 +4993,7 @@
       "providerCameraId": "10",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 12+150",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/e9ba703c-eefa-47fe-9795-b02f290e5e4d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/db90a5e1-f182-43ad-83e2-3bbecfc69e69/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 12.15,
       "side": null,
@@ -4810,7 +5002,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4818,7 +5010,7 @@
       "providerCameraId": "9",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 10+350 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/8972429b-0c3e-4208-a1c1-01a13311062d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/c60a041b-b5b9-478e-afcf-a1dd2d02cc14/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 10.35,
       "side": "B",
@@ -4830,7 +5022,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4848,7 +5040,7 @@
       "providerCameraId": "8",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 09+200 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/e0b32e60-b9e8-4b05-87eb-23fcc9188fa1/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/310ae98b-47a3-4032-a5c3-4b89b17acf63/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 9.2,
       "side": "B",
@@ -4860,7 +5052,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4878,7 +5070,7 @@
       "providerCameraId": "7",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 08+000 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/ec95f47d-230c-417c-ac51-1efda9ab598d/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/c285b77d-23d0-45d8-a719-b0d86a7a007c/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 8,
       "side": "B",
@@ -4890,7 +5082,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4908,7 +5100,7 @@
       "providerCameraId": "6",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 07+000 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/24371f50-f62a-452d-ab82-ca4144eb6dc0/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/f323b43c-0088-4764-aa4f-086b0d5ce6cd/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 7,
       "side": "B",
@@ -4920,7 +5112,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4938,7 +5130,7 @@
       "providerCameraId": "5",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 06+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/7207b186-416c-434c-9e9e-a1480c8d0ea6/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/c2d9e795-8ada-4e70-bcdf-f2b6e56e66ae/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 6,
       "side": null,
@@ -4947,7 +5139,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": null
     },
     {
@@ -4955,7 +5147,7 @@
       "providerCameraId": "4",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 05+500 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/2768a6ae-0dab-43c5-ab62-ecfd19857b35/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/f4117b90-c054-487c-9325-d112293e0cfc/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 5.5,
       "side": "B",
@@ -4967,7 +5159,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -4985,7 +5177,7 @@
       "providerCameraId": "3",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 05+000 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/8242635a-7b1a-406b-b9b2-c1173419d38a/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/c207fc25-4ae9-4182-bb4c-8f18fc5d0b68/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 5,
       "side": "B",
@@ -4997,7 +5189,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5015,7 +5207,7 @@
       "providerCameraId": "2",
       "highwayId": "jakarta-bogor-ciawi",
       "name": "JAGORAWI KM 05+000 | B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/1/8242635a-7b1a-406b-b9b2-c1173419d38a/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/1/c207fc25-4ae9-4182-bb4c-8f18fc5d0b68/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=jakarta-bogor-ciawi",
       "km": 5,
       "side": "B",
@@ -5027,7 +5219,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:32.097Z",
+      "scrapedAt": "2026-09-14T10:11:53.594Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5057,7 +5249,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5084,7 +5276,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z"
+      "scrapedAt": "2026-09-14T10:11:53.195Z"
     },
     {
       "id": "binamarga-akses-tanjung-priok-1180",
@@ -5100,7 +5292,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z"
+      "scrapedAt": "2026-09-14T10:11:53.195Z"
     },
     {
       "id": "binamarga-akses-tanjung-priok-1179",
@@ -5116,7 +5308,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z"
+      "scrapedAt": "2026-09-14T10:11:53.195Z"
     },
     {
       "id": "binamarga-akses-tanjung-priok-1178",
@@ -5132,7 +5324,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z"
+      "scrapedAt": "2026-09-14T10:11:53.195Z"
     },
     {
       "id": "binamarga-akses-tanjung-priok-1144",
@@ -5151,7 +5343,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5181,7 +5373,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5211,7 +5403,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5241,7 +5433,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5268,7 +5460,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z"
+      "scrapedAt": "2026-09-14T10:11:53.195Z"
     },
     {
       "id": "binamarga-akses-tanjung-priok-767",
@@ -5287,7 +5479,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5317,7 +5509,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5347,7 +5539,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5377,7 +5569,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5407,7 +5599,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5437,7 +5629,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5464,7 +5656,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": null
     },
     {
@@ -5484,7 +5676,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5514,7 +5706,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5544,7 +5736,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5574,7 +5766,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5604,7 +5796,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5634,7 +5826,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5664,7 +5856,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5694,7 +5886,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5724,7 +5916,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5754,7 +5946,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5784,7 +5976,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5814,7 +6006,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5844,7 +6036,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -5871,7 +6063,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.732Z",
+      "scrapedAt": "2026-09-14T10:11:53.195Z",
       "locationReview": null
     },
     {
@@ -5891,7 +6083,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -5930,7 +6122,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -5969,7 +6161,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -6008,7 +6200,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -6047,7 +6239,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -6086,7 +6278,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -6122,7 +6314,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -6148,7 +6340,7 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z"
+      "scrapedAt": "2026-09-14T10:11:52.818Z"
     },
     {
       "id": "binamarga-6-tol-dalam-kota-kelapa-gading-pulo-gebang-1520",
@@ -6167,7 +6359,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-01T08:38:31.383Z",
+      "scrapedAt": "2026-09-14T10:11:52.818Z",
       "directions": [
         "A",
         "B"
@@ -6194,7 +6386,7 @@
       "providerCameraId": "41",
       "highwayId": "dalam-kota",
       "name": "JTC KM 10+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/edd0da08-d14b-4765-bbe7-752e209d24d4/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/4441c070-37e0-4586-bde8-68755049ab3a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 10.6,
       "side": null,
@@ -6206,7 +6398,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6233,7 +6425,7 @@
       "providerCameraId": "53",
       "highwayId": "dalam-kota",
       "name": "JTC KM 19+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/8ff61b3e-3733-4152-bd06-150605018970/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/a4016690-5566-4d5c-b352-6f458d714bbc/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 19,
       "side": null,
@@ -6245,7 +6437,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6272,7 +6464,7 @@
       "providerCameraId": "52",
       "highwayId": "dalam-kota",
       "name": "JTC KM 18+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/064d202a-bd7b-4725-8897-835870c86266/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/2d357b50-2896-40b4-a9b6-d903c9f51a5e/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 18.2,
       "side": null,
@@ -6284,7 +6476,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6311,7 +6503,7 @@
       "providerCameraId": "51",
       "highwayId": "dalam-kota",
       "name": "JTC KM 17+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/066ebd2b-5443-4cca-87f1-d50fe1b83507/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/f90d8faf-b7f0-4e8d-8408-6e61a4a93b6e/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 17,
       "side": null,
@@ -6323,7 +6515,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6350,7 +6542,7 @@
       "providerCameraId": "50",
       "highwayId": "dalam-kota",
       "name": "JTC KM 16+100",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/df999e5b-7ede-4fd8-959e-6fc92842d7cf/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/dd119c84-fc0b-400a-a749-54377678d235/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 16.1,
       "side": null,
@@ -6362,7 +6554,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6389,7 +6581,7 @@
       "providerCameraId": "49",
       "highwayId": "dalam-kota",
       "name": "JTC KM 14+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/5a35f01e-0f52-4fe4-8b05-790f0db14eaa/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/60a6416d-a8b5-4f0d-b031-94a6619bc582/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 14,
       "side": null,
@@ -6401,7 +6593,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6428,7 +6620,7 @@
       "providerCameraId": "48",
       "highwayId": "dalam-kota",
       "name": "JTC KM 14+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/5a35f01e-0f52-4fe4-8b05-790f0db14eaa/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/60a6416d-a8b5-4f0d-b031-94a6619bc582/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 14,
       "side": null,
@@ -6437,14 +6629,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z"
+      "scrapedAt": "2026-09-14T10:11:52.119Z"
     },
     {
       "id": "binamarga-dalam-kota-47",
       "providerCameraId": "47",
       "highwayId": "dalam-kota",
       "name": "JTC KM 13+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/3b8c7aa7-07b8-44b2-b86e-0abecab60e17/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/85d6f5cc-eafe-485c-adec-92bf4a99210a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 13.2,
       "side": null,
@@ -6456,7 +6648,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6483,7 +6675,7 @@
       "providerCameraId": "46",
       "highwayId": "dalam-kota",
       "name": "JTC KM 13+200",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/3b8c7aa7-07b8-44b2-b86e-0abecab60e17/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/85d6f5cc-eafe-485c-adec-92bf4a99210a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 13.2,
       "side": null,
@@ -6492,14 +6684,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z"
+      "scrapedAt": "2026-09-14T10:11:52.119Z"
     },
     {
       "id": "binamarga-dalam-kota-45",
       "providerCameraId": "45",
       "highwayId": "dalam-kota",
       "name": "JTC KM 12+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/78976488-cd42-4f02-900f-64ec95174b21/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/f70a28ef-2bce-4077-80a9-3b0d597cff44/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 12,
       "side": null,
@@ -6511,7 +6703,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6538,7 +6730,7 @@
       "providerCameraId": "44",
       "highwayId": "dalam-kota",
       "name": "JTC KM 12+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/78976488-cd42-4f02-900f-64ec95174b21/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/f70a28ef-2bce-4077-80a9-3b0d597cff44/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 12,
       "side": null,
@@ -6547,14 +6739,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z"
+      "scrapedAt": "2026-09-14T10:11:52.119Z"
     },
     {
       "id": "binamarga-dalam-kota-43",
       "providerCameraId": "43",
       "highwayId": "dalam-kota",
       "name": "JTC KM 11+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/fe949219-601a-48b9-9c99-b847882ee564/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/8dabceba-b16d-4664-b387-7041d427c97a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 11,
       "side": null,
@@ -6566,7 +6758,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6593,7 +6785,7 @@
       "providerCameraId": "42",
       "highwayId": "dalam-kota",
       "name": "JTC KM 11+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/fe949219-601a-48b9-9c99-b847882ee564/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/8dabceba-b16d-4664-b387-7041d427c97a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 11,
       "side": null,
@@ -6602,14 +6794,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z"
+      "scrapedAt": "2026-09-14T10:11:52.119Z"
     },
     {
       "id": "binamarga-dalam-kota-28",
       "providerCameraId": "28",
       "highwayId": "dalam-kota",
       "name": "JTC KM 00+400 | CAWANG-CILILITAN",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/f47e6dfe-bc9a-4f7a-aa92-9b473c4b247e/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/a5e87ba0-9a43-4e00-94cc-4b265be48e1a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 0.4,
       "side": null,
@@ -6621,7 +6813,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6648,7 +6840,7 @@
       "providerCameraId": "40",
       "highwayId": "dalam-kota",
       "name": "JTC KM 10+600",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/edd0da08-d14b-4765-bbe7-752e209d24d4/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/4441c070-37e0-4586-bde8-68755049ab3a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 10.6,
       "side": null,
@@ -6657,14 +6849,14 @@
       "enabled": false,
       "curationStatus": "needs_review",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z"
+      "scrapedAt": "2026-09-14T10:11:52.119Z"
     },
     {
       "id": "binamarga-dalam-kota-39",
       "providerCameraId": "39",
       "highwayId": "dalam-kota",
       "name": "JTC KM 10+100",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/d1bc2d8a-f742-4da1-8ade-ab464bb872b3/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/701684b5-e775-42d1-9aec-53be9292667f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 10.1,
       "side": null,
@@ -6676,7 +6868,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6703,7 +6895,7 @@
       "providerCameraId": "38",
       "highwayId": "dalam-kota",
       "name": "JTC KM 07+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/eea4dabd-7c07-4096-aec4-2e6897b8c26f/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/886a41b4-9d5a-409d-b21f-0fb69b71f4d2/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 7,
       "side": null,
@@ -6715,7 +6907,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6742,7 +6934,7 @@
       "providerCameraId": "37",
       "highwayId": "dalam-kota",
       "name": "JTC KM 06+000",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/4c202560-6fbc-45dc-8b40-ad11485d3d11/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/9b051ffd-5a34-4574-9d34-3ec13eeedb5a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 6,
       "side": null,
@@ -6754,7 +6946,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6781,7 +6973,7 @@
       "providerCameraId": "36",
       "highwayId": "dalam-kota",
       "name": "JTC KM 05+400 B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/fd47bac7-bccb-4618-b466-e3a839cb2460/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/717e2805-848b-4c94-9561-e5eb20060d0a/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 5.4,
       "side": "B",
@@ -6793,7 +6985,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -6815,7 +7007,7 @@
       "providerCameraId": "35",
       "highwayId": "dalam-kota",
       "name": "JTC KM 05+400 A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/4f8b5964-0e4b-4fc6-bdd3-a97da4474bcd/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/7059faa8-6101-4678-aae0-b34cc1b44acb/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 5.4,
       "side": "A",
@@ -6827,7 +7019,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -6849,7 +7041,7 @@
       "providerCameraId": "34",
       "highwayId": "dalam-kota",
       "name": "JTC KM 03+800",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/ba80dd14-b814-4236-9964-25b113a3edb7/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/9863dd64-780a-4a46-b3d2-aa9eb74d569b/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 3.8,
       "side": null,
@@ -6861,7 +7053,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6888,7 +7080,7 @@
       "providerCameraId": "33",
       "highwayId": "dalam-kota",
       "name": "JTC KM 02+100",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/37138fd7-eb3e-4daa-9c0a-d59e1fe7c336/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/0416ef4b-3347-4017-90c0-db92f89b6b9f/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 2.1,
       "side": null,
@@ -6900,7 +7092,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6927,7 +7119,7 @@
       "providerCameraId": "32",
       "highwayId": "dalam-kota",
       "name": "JTC KM 00+700",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/663389d0-cbfd-4770-a74e-60b139e35b3a/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/c7e6cd19-4ac8-4791-a644-3bfd3f9c76aa/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 0.7,
       "side": null,
@@ -6939,7 +7131,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
@@ -6966,7 +7158,7 @@
       "providerCameraId": "31",
       "highwayId": "dalam-kota",
       "name": "JTC KM 00+400 A",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/10186f68-bd71-4c34-9fb5-6fb1d15bf2b6/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/aca1e5e8-813d-45c2-968f-a097bf75cde0/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 0.4,
       "side": "A",
@@ -6978,7 +7170,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -7000,7 +7192,7 @@
       "providerCameraId": "30",
       "highwayId": "dalam-kota",
       "name": "JTC KM 00+400 B",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/2e2a4511-33f9-4f8c-81d3-6dadb72c2a95/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/a421aa27-df8e-47cb-842d-4725cd0bdfbd/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 0.4,
       "side": "B",
@@ -7012,7 +7204,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "locationReview": {
         "method": "osm_route_stationing_interpolation",
         "status": "provisional",
@@ -7034,7 +7226,7 @@
       "providerCameraId": "29",
       "highwayId": "dalam-kota",
       "name": "JTC KM 00+400 | HALIM",
-      "streamUrl": "https://jmlive.jasamarga.com/hls/2/27923ccb-ef3d-408a-a99b-4e7d017a529f/index.m3u8",
+      "streamUrl": "https://jmlive.jasamarga.com/hls/2/de0aa32f-6c3e-47d1-a93a-19da2cb9ca3e/index.m3u8",
       "sourcePage": "https://binamarga.pu.go.id/contents/cctv_tol/?id_ruas=dalam-kota",
       "km": 0.4,
       "side": null,
@@ -7046,7 +7238,7 @@
       "enabled": true,
       "curationStatus": "provisional_stationing",
       "notes": "",
-      "scrapedAt": "2026-09-02T15:45:05.157Z",
+      "scrapedAt": "2026-09-14T10:11:52.119Z",
       "directions": [
         "A",
         "B"
